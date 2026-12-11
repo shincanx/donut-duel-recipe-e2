@@ -1,0 +1,5 @@
+Build entry 2 for the make.fun bounty "Donut Duel: Recipes Go Head to Head".
+Write a complete donut recipe with exact amounts, a step-by-step method with times and temperatures, and a topping or glaze, so a beginner can cook it tonight.
+Use a new concept, different from entry 1: pandan gula melaka filled bomboloni.
+main.py (Python standard library only) must write the recipe text to entry.txt inside $MAKEFUN_OUTPUT_DIR.
+Do not submit; leave a handoff for the finisher.
